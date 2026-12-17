@@ -1,5 +1,7 @@
 # mymcXTRA — Modern PlayStation 2 Memory Card Suite
 
+[![Total Downloads](https://shields.io/github/downloads/ps2oldgamer/mymcXTRA/latest/total?label=Latest%20Downloads&color=brightgreen)](https://github.com/ps2oldgamer/mymcXTRA/releases)
+
 # mymcXTRA
 
 [![Latest Release](https://shields.io/badge/GitHub-mymcXTRA-181717?logo=github)](https://github.com/ps2oldgamer/mymcXTRA/releases/latest)
