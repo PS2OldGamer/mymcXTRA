@@ -15,7 +15,7 @@
 * **Working `.max` & `.psu` Save Support:** Import and export individual game saves in EMS (`.psu`) and Action Replay MAX (`.max`) formats—including **fully working `.max` export**.
 * **Deep Folder & File Inspection:** Double-click any save directory to view internal filenames, `icon.sys`, icon assets, and exact byte sizes, with right-click options to import, export, or delete individual files.
 * **Real-Time 3D Icon Viewport:** Smooth multi-frame animated 3D save icons with alpha-blended textures, frontal depth lighting, and fluid mouse drag/orbit controls.
-* **Thread-Safe & Portable:** Memory-buffered file handling prevents Windows file-lock errors in a single ~30MB executable.
+* **Thread-Safe & Portable:** Memory-buffered file handling prevents Windows file-lock errors in a single ~50MB executable.
 
 ![mymcXTRA Save Inspection & 3D Preview](mymcXTRA2.png)
 
