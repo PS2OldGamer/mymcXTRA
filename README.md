@@ -1,0 +1,47 @@
+# mymcXTRA — Modern PlayStation 2 Memory Card Suite
+
+**mymcXTRA** is a modernized, standalone freeware utility (~30MB portable) built for managing PlayStation 2 memory card files, converting card formats, and previewing 3D save icons—with zero legacy Python or Visual C++ runtime dependencies.
+
+👉 **[Download the Latest Release Here](../../releases)**
+
+![mymcXTRA Main Interface](mymcXTRA.png)
+
+---
+
+## ✨ Key Features
+
+* **Universal Card Conversion:** Convert cleanly between **`.ps2`** (PCSX2), **`.mc2`** (MemCard PRO2), **`.mcd`** (SD2PSX), and **`.bin`** (OPL / raw dumps).
+* **Blank Card Creation:** Generate formatted, empty memory cards for `.ps2`, `.mc2`, `.mcd`, and `.bin`.
+* **Working `.max` & `.psu` Save Support:** Import and export individual game saves in EMS (`.psu`) and Action Replay MAX (`.max`) formats—including **fully working `.max` export**.
+* **Deep Folder & File Inspection:** Double-click any save directory to view internal filenames, `icon.sys`, icon assets, and exact byte sizes, with right-click options to import, export, or delete individual files.
+* **Real-Time 3D Icon Viewport:** Smooth multi-frame animated 3D save icons with alpha-blended textures, frontal depth lighting, and fluid mouse drag/orbit controls.
+* **Thread-Safe & Portable:** Memory-buffered file handling prevents Windows file-lock errors in a single ~30MB executable.
+
+![mymcXTRA Save Inspection & 3D Preview](mymcXTRA2.png)
+
+---
+
+## 🎮 Supported Formats
+
+* **`.ps2`** — Read, Write, Convert & Create Blank (PCSX2 / AetherSX2 / NetherSX2)
+* **`.mc2`** — Read, Write, Convert & Create Blank (MemCard PRO2)
+* **`.mcd`** — Read, Write, Convert & Create Blank (SD2PSX / emulators)
+* **`.bin`** — Read, Write, Convert & Create Blank (OPL / raw dumps)
+* **`.psu`** — Import & Export Single Saves (wLaunchELF / uLaunchELF)
+* **`.max`** — Import & Export Single Saves (**Working `.max` export** for Action Replay MAX & GameFAQs archives)
+
+---
+
+## 💻 System Requirements
+
+* **OS:** Windows 10 or Windows 11 (64-bit)
+* **Graphics:** OpenGL 3.3 or higher
+
+---
+
+## 📜 Heritage, Credits & License
+
+* **Original Format Decoder:** Ross Ridge (`mymc`)
+* **Modern Engine, Multi-Format Layer & 3D Viewport:** M Wiggins AKA Wigs (`mymcXTRA` Developers)
+
+Built from scratch with clean-room modules and no GPL or copyleft dependencies. Released as **freeware for personal, non-commercial use**. You may redistribute the original, unmodified package free of charge; decompiling, modifying, or hosting behind paywalls/paid shorteners is prohibited. Provided "as is" without warranty. See `License.txt` for full terms.
