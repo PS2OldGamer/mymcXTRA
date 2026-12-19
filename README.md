@@ -19,7 +19,8 @@ v1.3.0
 https://www.virustotal.com/gui/file/4e9a57253cd925dff24ea20e87cbe53e669dbc78ea8c0591e15fef3156557942
 SHA-256: 4e9a57253cd925dff24ea20e87cbe53e669dbc78ea8c0591e15fef3156557942
 
-Note: Because this utility is unsigned freeware, Windows SmartScreen may show a 'Windows protected your PC' prompt on first run—you can verify the SHA256 checksum above against the VirusTotal report
+Note: Because this utility is unsigned freeware, Windows SmartScreen may show a 'Windows protected your PC' prompt on first run—you can verify the SHA256 checksum above against the VirusTotal report. 
+
 All necessary files are included and unpacked into a temporary folder when run. Some antivirus packages mark this as suspicious behaviour.
 
 👉 **[Download the Latest Release Here](../../releases)**
