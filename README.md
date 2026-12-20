@@ -39,6 +39,26 @@ All necessary files are included and unpacked into a temporary folder when run. 
 
 ![mymcXTRA Save Inspection & 3D Preview](mymcXTRA2.png)
 
+![mymcXTRA FreeMcBoot Editor & File Manager](mymcXTRA3.png)
+
+* **Built-In FreeMcBoot (FMCB) Menu Manager:** Edit `FREEMCB.CNF` menu slots and positions directly inside the app—inject `.elf` homebrew from your PC straight into `APPS` or link existing `.elf` files on the card with zero manual config editing.
+* **Batch GameID Folder & Card Migration Manager:** Built for MemCard PRO2, sd2psXtd, and PSxMemCard Gen2 users—extract all memory card images out of nested GameID subfolders (removing empty folders automatically), batch-convert them between `.mc2`, `.mcd`, and `.bin`, and auto-sort GameID files back into matching GameID folders in one click.
+* **Save Region Changer:** Convert game save regions directly within the utility.
+
+---
+
+## 🚀 Quick Start & Common Workflows
+
+### 1. Migrate Cards Between MemCard PRO2, sd2psXtd & PSxMemCard Gen2
+1. Open the **File Manager** tab and point it at your main folder containing GameID subfolders to pull all card images into one place and clean up empty folders.
+2. Batch-convert the extracted card images between **`.mc2`**, **`.mcd`**, and **`.bin`**.
+3. Switch to the **Auto-Sort / Folder Builder** tab to select your converted GameID files and automatically recreate matching GameID folders with each file sorted inside.
+
+### 2. Configure a FreeMcBoot Card for MemCard PRO2 or sd2psXtd
+1. Open an existing **8MB** FreeMcBoot memory card image (`.ps2`, `.mc2`, `.mcd`, or `.bin`). *(Keep FMCB boot images at 8MB for full compatibility.)*
+2. Click the **FMCB Editor** button to assign OSD menu slots and inject `.elf` apps (such as **OPL-MMCE** or **wLaunchELF**) straight into `APPS`, or link existing `.elf` files on the card.
+3. Export as `.mcd` to `MemoryCards/PS2/BOOT/BootCard.mcd` (**sd2psXtd**) or as `.mc2` to `PS2/MemoryCard1/MemoryCard1-1.mc2` (**MemCard PRO2**).
+
 ---
 
 ## 🎮 Supported Formats
