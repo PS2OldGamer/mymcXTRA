@@ -12,6 +12,7 @@ mymcXTRA is a modernized, standalone freeware utility (~50MB portable) built for
 
 Install version:
 
+v1.4.1
 https://www.virustotal.com/gui/file/2f1196da79f642f4d3d7ca34da5651ed37746d04c7f2a9d5b8563d1c57a60834
 SHA-256: 2f1196da79f642f4d3d7ca34da5651ed37746d04c7f2a9d5b8563d1c57a60834
 
