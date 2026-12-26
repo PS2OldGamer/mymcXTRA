@@ -8,7 +8,7 @@
 
 > **Quick Links:** [Download Latest Release](https://github.com/ps2oldgamer/mymcXTRA/releases/latest) | [All Releases](https://github.com/ps2oldgamer/mymcXTRA/releases)
 
-mymcXTRA is a modernized, standalone freeware utility (~50MB portable) built for managing PlayStation 2 memory card files, converting card formats, and previewing 3D save icons—with zero legacy Python or Visual C++ runtime dependencies.
+mymcXTRA is a modernized, standalone freeware utility built for managing PlayStation 2 memory card files, converting card formats, and previewing 3D save icons—with zero legacy Python or Visual C++ runtime dependencies.
 
 v1.4.1
 https://www.virustotal.com/gui/file/2f1196da79f642f4d3d7ca34da5651ed37746d04c7f2a9d5b8563d1c57a60834
