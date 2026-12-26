@@ -31,6 +31,7 @@ https://www.virustotal.com/gui/file/4e9a57253cd925dff24ea20e87cbe53e669dbc78ea8c
 SHA-256: 4e9a57253cd925dff24ea20e87cbe53e669dbc78ea8c0591e15fef3156557942
 
 Note: Because this utility is unsigned freeware, Windows SmartScreen may show a 'Windows protected your PC' prompt on first run—you can verify the SHA256 checksum above against the VirusTotal report. 
+All necessary files are included and unpacked into a temporary folder when run. Some antivirus packages mark this as suspicious behaviour.
 
 ## 🛡️ Security & VirusTotal Transparency
 
@@ -49,7 +50,6 @@ If you inspect the **Behavior** tab on VirusTotal, you will see informational ta
 
 *Note: Because this is an unsigned indie freeware project, Windows Defender SmartScreen may display an "Unknown Publisher" prompt on first run. Clicking **More info → Run anyway** will launch the standard installer.*
 
-All necessary files are included and unpacked into a temporary folder when run. Some antivirus packages mark this as suspicious behaviour.
 
 👉 **[Download the Latest Release Here](../../releases)**
 
