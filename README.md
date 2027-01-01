@@ -10,6 +10,16 @@
 
 mymcXTRA is a modernized, standalone freeware utility built for managing PlayStation 2 memory card files, converting card formats, and previewing 3D save icons—with zero legacy Python or Visual C++ runtime dependencies.
 
+v1.5.0 Portable Edition
+
+https://www.virustotal.com/gui/file/bff43a2439fdb5cdedd39fc2dbe4290441c9f311cfc45a2d0cd37d5b29f29f12
+SHA-256: bff43a2439fdb5cdedd39fc2dbe4290441c9f311cfc45a2d0cd37d5b29f29f12
+
+v1.5.0 Installer
+
+https://www.virustotal.com/gui/file/292b44d3f4a049f92509ee96fae5dc9ca048747c1c811468d277249edb454b26
+SHA-256: 292b44d3f4a049f92509ee96fae5dc9ca048747c1c811468d277249edb454b26
+
 v1.4.1 Portable Edition
 
 https://www.virustotal.com/gui/file/b7b6fac09cca7e7d12a0bdccf75a646c06e4d102de795320a749b486c5a936eb
