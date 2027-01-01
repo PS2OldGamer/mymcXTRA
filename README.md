@@ -49,6 +49,8 @@ SHA-256: 2f1196da79f642f4d3d7ca34da5651ed37746d04c7f2a9d5b8563d1c57a60834
 
 ![mymcXTRA FreeMcBoot Editor & File Manager](mymcXTRA3.png)
 
+![mymcXTRA HDD Manager](mymcXTRA4.png)
+
 * **Built-In FreeMcBoot (FMCB) Menu Manager:** Edit `FREEMCB.CNF` menu slots and positions directly inside the app—inject `.elf` homebrew from your PC straight into `APPS` or link existing `.elf` files on the card with zero manual config editing.
 * **Batch GameID Folder & Card Migration Manager:** Built for MemCard PRO2, sd2psXtd, and PSxMemCard Gen2 users—extract all memory card images out of nested GameID subfolders (removing empty folders automatically), batch-convert them between `.mc2`, `.mcd`, and `.bin`, and auto-sort GameID files back into matching GameID folders in one click.
 * **Save Region Changer:** Convert game save regions directly within the utility.
