@@ -109,4 +109,4 @@ If mymcXTRA saved you from juggling multiple PS2 tools, please consider leaving 
 * **Original Format Decoder:** Ross Ridge (`mymc`)
 * **Modern Engine, Multi-Format Layer & 3D Viewport:** M Wiggins AKA Wigs (`mymcXTRA` Developers)
 
-Built from original, updated PD mymc files and clean-room modules with no GPL or copyleft dependencies. Released as **freeware for personal, non-commercial use**. You may redistribute the original, unmodified package free of charge; decompiling, modifying, or hosting behind paywalls/paid shorteners is prohibited. Provided "as is" without warranty. See `License.txt` for full terms.
+Built from original, updated PD mymc files and clean-room modules with no GPL or copyleft dependencies. Released as **freeware for personal, non-commercial use**. You may redistribute the original, unmodified package free of charge; decompiling, modifying, or hosting behind paywalls/paid shorteners is prohibited. Provided "as is" without warranty. See `License.txt` for full terms. Built with AI assistance.
