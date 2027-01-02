@@ -8,7 +8,7 @@
 
 > **Quick Links:** [Download Latest Release](https://github.com/ps2oldgamer/mymcXTRA/releases/latest) | [All Releases](https://github.com/ps2oldgamer/mymcXTRA/releases)
 
-mymcXTRA is a standalone Windows GUI utility built for managing PlayStation 2 memory card files, converting card formats, and previewing 3D save icons—with zero legacy Python or Visual C++ runtime dependencies, PS2 memory cards, hard drives, and FMCB management—built to replace juggling half a dozen legacy CLI tools and broken Python dependencies..
+mymcXTRA is a standalone Windows GUI utility built for managing PlayStation 2 memory card files, converting card formats, and previewing 3D save icons — with zero legacy Python or Visual C++ runtime dependencies. PS2 memory cards, hard drive, and FMCB management — built to replace juggling half a dozen legacy CLI tools and broken Python dependencies..
 
 
 Available as either a standard Windows installer or a zero-setup portable .exe.
