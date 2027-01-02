@@ -38,12 +38,19 @@ SHA-256: 2f1196da79f642f4d3d7ca34da5651ed37746d04c7f2a9d5b8563d1c57a60834
 
 ## ✨ Key Features
 
-* **Universal Card Conversion:** Convert cleanly between **`.ps2`** (PCSX2), **`.mc2`** (MemCard PRO2), **`.mcd`** (SD2PSX), and **`.bin`** (OPL / raw dumps).
 * **Blank Card Creation:** Generate formatted, empty memory cards for `.ps2`, `.mc2`, `.mcd`, and `.bin`.
 * **Working `.max` & `.psu` Save Support:** Import and export individual game saves in EMS (`.psu`) and Action Replay MAX (`.max`) formats—including **fully working `.max` export**.
-* **Deep Folder & File Inspection:** Double-click any save directory to view internal filenames, `icon.sys`, icon assets, and exact byte sizes, with right-click options to import, export, or delete individual files.
 * **Real-Time 3D Icon Viewport:** Smooth multi-frame animated 3D save icons with alpha-blended textures, frontal depth lighting, and fluid mouse drag/orbit controls.
 * **Thread-Safe & Portable:** Memory-buffered file handling prevents Windows file-lock errors in a single ~50MB executable.
+* **Full Format Conversion:** Convert seamlessly across all standard PS2 memory card image formats.
+• **Modern Hardware Support:** Manage image files directly for MemCard PRO2 and SD2PSX.
+• **Granular Save Editing:** Import, export, and delete individual files inside specific save folders—not just whole .psu/.max containers.
+• **Region Conversion:** Convert saves across regions (e.g., PAL ↔ NTSC).
+• **FMCB Image Customization:** Edit FreeMcBoot menus and inject .elf homebrew directly into FMCB card images.
+• **PS2 HDD & OPL Access:** Browse and manage files on PS2 hard drives and OPL partitions.
+• **Batch Folder Scanning:** List the contents of every memory card image in a directory at once.
+
+If mymcXTRA saved you from juggling multiple PS2 tools, please consider leaving a ⭐ at the top of the repo. Because there are so many older mymc forks around, stars are the best way to help other PS2, PCSX2, and MemCard PRO2 users find this version.
 
 ![mymcXTRA Save Inspection & 3D Preview](mymcXTRA2.png)
 
