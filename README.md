@@ -50,7 +50,9 @@ SHA-256: 2f1196da79f642f4d3d7ca34da5651ed37746d04c7f2a9d5b8563d1c57a60834
 * **PS2 HDD & OPL Access:** Browse and manage files on PS2 hard drives and OPL partitions.
 * **Batch Folder Scanning:** List the contents of every memory card image in a directory at once.
 
+
 If mymcXTRA saved you from juggling multiple PS2 tools, please consider leaving a ⭐ at the top of the repo. Because there are so many older mymc forks around, stars are the best way to help other PS2, PCSX2, and MemCard PRO2 users find this version.
+
 
 ![mymcXTRA Save Inspection & 3D Preview](mymcXTRA2.png)
 
